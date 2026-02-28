@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - HUJ Armenia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <h3 class="logo">HUJ</h3>
+            
+            <!-- Десктопное меню (скролл-ссылки) -->
+            <nav class="scroll_menu">
+                <div class="menu_item"><a class="scroll" href="#hero">About HUJ Armenia</a></div>
+                <div class="menu_item"><a class="scroll" href="#activities">Our History and Mission</a></div>
+                <div class="menu_item"><a class="scroll" href="#becomeValounteer">Our Team</a></div>
+            </nav>
+
+            <!-- Десктопное основное меню -->
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="valounteer.html">Become a volunteer</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+
+            <!-- Бургер-иконка -->
+            <button class="menu_small_icon" id="burgerBtn">
+                <span class="stick"></span>
+                <span class="stick"></span>
+                <span class="stick"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <nav class="menu-small">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="valounteer.html">Become a volunteer</a>
+        <a href="feedback.html">Feedback</a>
+        <div class="menu-small-divider"></div>
+        <a class="scroll" href="#hero">About HUJ Armenia</a>
+        <a class="scroll" href="#activities">Our History and Mission</a>
+        <a class="scroll" href="#becomeValounteer">Our Team</a>
+    </nav>
+
+    <!-- Затемнение фона при открытии бургера меню -->
+    <div class="overlay"></div>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <h1>About HUJ Armenia</h1>
+                <p class="subtitle">Our history, mission, and values</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="activities">
+            <div class="container">
+                <h2>Our History</h2>
+                <div class="card">
+                    <p>Founded in 1965, HUJ has been at the forefront of volunteerism in Armenia for over five decades.</p>
+                </div>
+
+                <h2>Our Mission</h2>
+                <div class="card">
+                    <p>Our mission is to promote volunteerism and foster cross-cultural understanding through meaningful volunteer exchanges.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="becomeValounteer">
+            <div class="container">
+                <h2>Our Team</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">Anna Hakobyan</h3>
+                        <p>Over 15 years of experience in volunteer management and international cooperation.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">David Mkrtchyan</h3>
+                        <p>Expert in project coordination and international partnerships.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">Lusine Grigoryan</h3>
+                        <p>Specialized in volunteer training and cross-cultural programs.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">Armen Petrosyan</h3>
+                        <p>Responsible for volunteer recruitment and local project management.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">Mariam Sargsyan</h3>
+                        <p>Leads communication, PR and partnership development activities.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar">👤</div>
+                        <h3 class="name">Gevorg Harutyunyan</h3>
+                        <p>Coordinates long-term volunteering programs and ESC projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 HUJ - Voluntary Service of Armenia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="about.js"></script>
+</body>
+</html>

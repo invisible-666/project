@@ -1,0 +1,84 @@
+let condition = false;
+let start = 0;
+let end = 0;
+
+$(document).ready(function() {
+    function openMenu() {
+        $('.menu-small').addClass('active');
+        $('.menu_small_icon').addClass('active');
+        $('.overlay').addClass('active');
+        $('body').addClass('menu-open');
+        
+        anime({
+            targets: '.menu-small',
+            translateX: ['100%', '0'],
+            duration: 400,
+            easing: 'easeOutCubic'
+        });
+        
+        condition = true;
+    }
+    
+    function closeMenu() {
+        $('.menu_small_icon').removeClass('active');
+        $('.overlay').removeClass('active');
+        $('body').removeClass('menu-open');
+        
+        anime({
+            targets: '.menu-small',
+            translateX: ['0', '100%'],
+            duration: 400,
+            easing: 'easeInCubic',
+            complete: function() {
+                $('.menu-small').removeClass('active');
+            }
+        });
+        
+        condition = false;
+    }
+    
+    $('#burgerBtn').click(function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        
+        if (!condition) {
+            openMenu();
+        } else {
+            closeMenu();
+        }
+        
+        return false;
+    });
+    
+    $('.overlay').click(function() {
+        closeMenu();
+    });
+    
+    $('.menu-small a').click(function() {
+        closeMenu();
+    });
+    
+    $('.menu-small').click(function(event) {
+        event.stopPropagation();
+    });
+    
+    $(document).keyup(function(e) {
+        if (e.key === "Escape" && condition) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
+    });
+    
+    $('.scroll').click(function(event) {
+        event.preventDefault();
+        var target = $(this).attr('href');
+        $('html, body').animate({
+            scrollTop: $(target).offset().top - 90
+        }, 1000);
+        
+        if (condition) {
+            closeMenu();
+        }
+    });
+});

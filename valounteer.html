@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUJ - Voluntary Service of Armenia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="valounteer.css">
+</head>
+<body>
+    <header>    
+        <div class="container header-container">
+            <h3 class="logo">HUJ</h3>
+
+            <nav class="scroll_menu">
+                <div class="menu_item"><a class="scroll" href="#hero">Become a Volunteer</a></div>
+                <div class="menu_item"><a class="scroll" href="#activities">Volunteer Opportunities</a></div>
+                <div class="menu_item"><a class="scroll" href="#becomeValounteer">Requirements & Process</a></div>
+            </nav>
+
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="valounteer.html" class="active">Become a volunteer</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+
+            <button class="menu_small_icon" id="burgerBtn">
+                <span class="stick"></span>
+                <span class="stick"></span>
+                <span class="stick"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <nav class="menu-small">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="valounteer.html" class="active">Become a volunteer</a>
+        <a href="feedback.html">Feedback</a>
+        <div class="menu-small-divider"></div>
+        <a class="scroll" href="#hero">Become a Volunteer</a>
+        <a class="scroll" href="#activities">Volunteer Opportunities</a>
+        <a class="scroll" href="#becomeValounteer">Requirements & Process</a>
+    </nav>
+
+    <!-- Затемнение фона -->
+    <div class="overlay"></div>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <h1>Become a Volunteer</h1>
+                <p class="subtitle">Join our community and make a difference in Armenia</p>
+            </div>
+        </section>
+
+        <section class="activities-section" id="activities">
+            <div class="container">
+                <h2>Volunteer Opportunities</h2>
+                <div class="cards-grid">
+                    <div class="activity-card">
+                        <div class="card-icon">🏕️</div>
+                        <p>Organizing international and joint voluntary work camps in Armenia</p>
+                    </div>
+                    <div class="activity-card">
+                        <div class="card-icon">🏕️</div>
+                        <p>Sending Armenian volunteers to international voluntary work camps abroad</p>
+                    </div>
+                    <div class="activity-card">
+                        <div class="card-icon">🎓</div>
+                        <p>Sending Armenian volunteers to trainings/seminars abroad</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="becomeValounteer">
+            <div class="container">
+                <h2>Requirements & Process</h2>
+                <div class="divider"></div>
+
+                <ol class="process-list">
+                    <li>
+                        <strong>Explore Opportunities</strong><br>
+                        Browse our available volunteer positions and choose the one that matches your interests and skills.
+                    </li>
+                    <li>
+                        <strong>Apply</strong><br>
+                        Fill out the application form for the selected program or send us an email with your motivation.
+                    </li>
+                    <li>
+                        <strong>Interview & Selection</strong><br>
+                        We will contact you for a short interview to discuss details and expectations.
+                    </li>
+                    <li>
+                        <strong>Preparation & Training</strong><br>
+                        Participate in orientation meeting and get all necessary information before the project.
+                    </li>
+                    <li>
+                        <strong>Volunteer & Make Impact</strong><br>
+                        Join the project, gain experience and become part of the international volunteer community!
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 HUJ - Voluntary Service of Armenia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="valounteer.js"></script>
+</body>
+</html>
