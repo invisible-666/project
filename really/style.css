@@ -36,7 +36,7 @@ body.menu-open {
 
 header {
     background: white;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -55,7 +55,8 @@ header {
     font-weight: 700;
 }
 
-.menu, .scroll_menu {
+.menu,
+.scroll_menu {
     display: flex;
     gap: 2.4rem;
 }
@@ -89,12 +90,13 @@ header {
 }
 
 .bx-viewport {
-    max-height: 110px;
+    max-height: 100%;
 }
 
 .bxslider>li {
-    max-height: 100px;
-    min-height: 100px;
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 /* Бургер */
@@ -149,7 +151,7 @@ header {
     max-width: 85%;
     height: 100vh;
     background: white;
-    box-shadow: -5px 0 30px rgba(0,0,0,0.15);
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.15);
     transform: translateX(100%);
     transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 1001;
@@ -259,13 +261,13 @@ header {
     border-radius: 10px;
     padding: 2rem 1.5rem;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     transition: all 0.25s ease;
 }
 
 .activity-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
 }
 
 .card-icon {
@@ -366,9 +368,11 @@ footer p {
     .menu {
         display: none !important;
     }
+
     .scroll_menu {
         display: none !important;
     }
+
     .menu_small_icon {
         display: flex !important;
     }
@@ -378,11 +382,23 @@ footer p {
     .logo {
         font-size: 2.2rem;
     }
+
     .hero h1 {
         font-size: 2.5rem;
     }
+
     .subtitle {
         font-size: 1.2rem;
+    }
+
+    .bx-wrapper {
+        margin: 0 auto;
+    }
+
+    .bx-viewport {
+        border: none !important;
+        box-shadow: none !important;
+        left: 0 !important;
     }
 }
 

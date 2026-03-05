@@ -81,10 +81,35 @@ $(document).ready(function() {
 
 
 $('.bxslider').bxSlider({
-  minSlides: 4,
-  maxSlides: 4,
-  slideWidth: 200,
-  slideMargin: 10,
-  ticker: true,
-  speed: 10000
+    captions: true,
+    nextText: '',
+    prevText: '',
+    easing: 'jswing',
+    ticker: true,
+    speed: 9000,
+    adaptiveHeight: true,
+    slideWidth: 170,
+    minSlides: 4,
+    maxSlides: 4,
+    slideMargin: 10,
+    responsive: [
+        {
+            breakpoint: 768,
+            settings: {
+                slideWidth: 120,
+                minSlides: 2,
+                maxSlides: 2,
+                slideMargin: 8
+            }
+        },
+        {
+            breakpoint: 480,
+            settings: {
+                slideWidth: 100,
+                minSlides: 1,
+                maxSlides: 1,
+                slideMargin: 0
+            }
+        }
+    ]
 });

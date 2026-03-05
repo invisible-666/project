@@ -65,8 +65,6 @@ $(document).ready(function() {
     $(document).keyup(function(e) {
         if (e.key === "Escape" && condition) {
             closeMenu();
-        } else if (e.key === "Escape" && !condition) {
-            openMenu();
         }
     });
     
