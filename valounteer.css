@@ -4,6 +4,135 @@
     box-sizing: border-box;
 }
 
+/*====================================================================*/
+/* fancy navigation menu styles copied from empty site */
+.navigation {
+    background: black;
+    border-radius: 10px;
+    align-items: center;
+    position: relative;
+}
+
+.navigation ul {
+    position: relative;
+    display: flex;
+    width: 350px;
+}
+
+.navigation ul li {
+    position: relative;
+    list-style: none;
+    width: 70px;
+    height: 70px;
+    z-index: 1;
+}
+
+.navigation ul li a {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    font-weight: 500;
+}
+
+.navigation ul li a .icon {
+    position: relative;
+    display: block;
+    font-size: 1.5em;
+    line-height: 75px;
+    transition: .5s;
+    color: rgba(255, 255, 255, .5);
+}
+
+.navigation ul li:hover a .icon {
+    color: rgba(255, 255, 255, 1);
+}
+
+.navigation ul li.active a .icon {
+    transform: translateY(-8px);
+    color: #29fd53;
+}
+
+.navigation ul li a .text {
+    position: absolute;
+    opacity: 0;
+    font-weight: 600;
+    font-size: .5em;
+    color: #222327;
+    transform: .5s;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    transform: translateY(0px);
+}
+
+.navigation ul li.active .text {
+    transform: translateY(13px);
+    opacity: 1;
+}
+
+.indicator {
+    position: absolute;
+    height: 70px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .5s;
+}
+
+.indicator::before {
+    content: '';
+    position: absolute;
+    bottom: 13px;
+    width: 80%;
+    height: 14px;
+    background: #29fd53;
+    border-radius: 10px;
+}
+
+.indicator::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    width: 7.5px;
+    height: 7.5px;
+    border-radius: 50%;
+    background: #333;
+    box-shadow: 0 0 0 2px #29fd53, 50px 50px #29fd53,40px 0 #29fd53, 0 40px #29fd53;
+    transform: rotate(45deg);
+    animation: animate 2s ease-in-out infinite;
+}
+
+@keyframes animate {
+    0%, 100% {
+        transform: rotate(35deg);
+    }
+    50% {
+        transform: rotate(55deg);
+    }
+}
+
+.navigation ul li:nth-child(2).active ~ .indicator {
+    transform: translateX(calc(70px * 1));
+}
+
+.navigation ul li:nth-child(3).active ~ .indicator {
+    transform: translateX(calc(70px * 2));
+}
+
+.navigation ul li:nth-child(4).active ~ .indicator {
+    transform: translateX(calc(70px * 3));
+}
+
+.navigation ul li:nth-child(5).active ~ .indicator {
+    transform: translateX(calc(70px * 4));
+}
+
+/*====================================================================*/
+
 :root {
     --primary: #1A4D8C;
     --primary-light: #588CCC;

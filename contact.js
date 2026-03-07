@@ -79,4 +79,13 @@ $(document).ready(function() {
             closeMenu();
         }
     });
+
+    // active state for fancy desktop menu
+    var list = document.querySelectorAll('.list');
+    list.forEach(function(item) {
+        item.addEventListener('click', function() {
+            list.forEach(function(i) { i.classList.remove('active'); });
+            this.classList.add('active');
+        });
+    });
 });
