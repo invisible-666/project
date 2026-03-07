@@ -79,7 +79,7 @@ $(document).ready(function() {
             closeMenu();
         }
     });
-    // scrollspy: update active menu item while scrolling
+    
     function updateActiveOnScroll() {
         var scrollPos = $(window).scrollTop();
         $('.navigation ul li a').each(function() {
@@ -92,7 +92,7 @@ $(document).ready(function() {
         });
     }
     $(window).on('scroll', updateActiveOnScroll);
-    // active state for fancy desktop menu
+    
     var list = document.querySelectorAll('.list');
     list.forEach(function(item) {
         item.addEventListener('click', function() {

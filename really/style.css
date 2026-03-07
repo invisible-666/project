@@ -6,8 +6,7 @@
     box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
-/*///////////////////////////////////////////////////////////////////*/
-/* Added cool menu */
+
 .navigation {
     background: black;
     border-radius: 10px;
@@ -132,8 +131,6 @@
 .navigation ul li:nth-child(5).active ~ .indicator {
     transform: translateX(calc(70px * 4));
 }
-
-/*///////////////////////////////////////////////////////////////////*/
 
 :root {
     --primary: #1A4D8C;
