@@ -79,7 +79,19 @@ $(document).ready(function() {
             closeMenu();
         }
     });
-
+    // scrollspy: update active menu item while scrolling
+    function updateActiveOnScroll() {
+        var scrollPos = $(window).scrollTop();
+        $('.navigation ul li a').each(function() {
+            var currLink = $(this);
+            var refElement = $(currLink.attr("href"));
+            if (refElement.length && refElement.offset().top - 100 <= scrollPos && refElement.offset().top + refElement.outerHeight() > scrollPos) {
+                $('.navigation ul li').removeClass("active");
+                currLink.closest('li').addClass("active");
+            }
+        });
+    }
+    $(window).on('scroll', updateActiveOnScroll);
     // active state for fancy desktop menu
     var list = document.querySelectorAll('.list');
     list.forEach(function(item) {
